@@ -25,6 +25,7 @@ footer{font-size:14px;padding-block:26px}[hidden]{display:none!important}
 main>:first-child{padding-top:58px}
 @media(max-width:760px){.bar::after{height:50px;top:calc(100% - 12px)}main>:first-child{padding-top:46px}}
 @media print{.bar::after{display:none}}
+.top .logo{padding:0}.top .logo img{display:block;height:48px;width:auto}@media(max-width:760px){.top .logo img{height:40px}}
 .tab{background:#0b3336!important}.tab a[aria-current]{color:#f6d77a!important}
 .top .cta{background:var(--ink);color:var(--body);padding:8px 18px;border-radius:999px}
 .tab{display:none}
