@@ -1,4 +1,4 @@
-# airtheramin.com
+# airtheremin.com
 
 Static site: theremin song settings, play-alongs and lessons. Plain HTML, served by GitHub Pages from `main`.
 
