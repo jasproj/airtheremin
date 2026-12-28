@@ -20,6 +20,10 @@ button{font-weight:600;cursor:pointer}button[aria-pressed=true]{background:var(-
 .top a{color:inherit}.w{max-width:1040px;margin:auto;padding-inline:max(16px,4vw)}
 .bar{background:#0b3336 repeating-linear-gradient(90deg,#0000 0 26px,#ffffff0d 26px 40px,#00000026 40px 58px);color:#fdf6e3;position:relative}
 .bar .logo{color:#f6d77a}.bar .top .cta{background:#f6d77a;color:#221a10}
+.bar::after{content:"";position:absolute;left:0;right:0;top:calc(100% - 14px);height:64px;background:url(/tinsel.webp) center top/auto 100% repeat-x;pointer-events:none;z-index:3}
+main>:first-child{padding-top:58px}
+@media(max-width:760px){.bar::after{height:50px;top:calc(100% - 12px)}main>:first-child{padding-top:46px}}
+@media print{.bar::after{display:none}}
 .tab{background:#0b3336!important}.tab a[aria-current]{color:#f6d77a!important}
 .top .cta{background:var(--ink);color:var(--body);padding:8px 18px;border-radius:999px}
 .tab{display:none}
