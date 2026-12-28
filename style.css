@@ -21,8 +21,6 @@ footer{font-size:14px;padding-block:26px}[hidden]{display:none!important}
 
 .bar{background:#0b3336 repeating-linear-gradient(90deg,#0000 0 26px,#ffffff0d 26px 40px,#00000026 40px 58px);color:#fdf6e3;position:relative}
 .bar .logo{color:#f6d77a}.bar .top .cta{background:#f6d77a;color:#221a10}
-.bar::after,.dark::before,.stagebg::after{content:"";position:absolute;left:0;right:0;height:16px;pointer-events:none;background:repeating-linear-gradient(90deg,#fff3b8 0 2px,#c8962e 2px 5px,#f6d77a 5px 7px,#e9eef2 7px 9px,#a97a1d 9px 12px,#fbe9a0 12px 13px);-webkit-mask:linear-gradient(#000 35%,#0000),repeating-linear-gradient(90deg,#000 0 3px,#0006 3px 5px,#000 5px 6px,#0003 6px 9px);-webkit-mask-composite:source-in;mask:linear-gradient(#000 35%,#0000),repeating-linear-gradient(90deg,#000 0 3px,#0006 3px 5px,#000 5px 6px,#0003 6px 9px);mask-composite:intersect;z-index:2}
-.bar::after{top:100%}.dark::before{top:0}.stagebg::after{top:100%}
 .tab{background:#0b3336!important}.tab a[aria-current]{color:#f6d77a!important}
 .top .cta{background:var(--ink);color:var(--body);padding:8px 18px;border-radius:999px}
 .tab{display:none}
