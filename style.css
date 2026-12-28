@@ -19,7 +19,7 @@ input{font:18px "Work Sans",sans-serif;min-height:52px;border:2px solid var(--in
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px}td,th{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid #221a1040}
 footer{font-size:14px;padding-block:26px}[hidden]{display:none!important}
 
-.bar{background:#0b3336 repeating-linear-gradient(90deg,#0000 0 26px,#ffffff0d 26px 40px,#00000026 40px 58px);color:#fdf6e3;position:relative}
+.bar{background:#06211f url(/curtain.jpg) center top/640px 640px;color:#fdf6e3;position:relative}
 .bar .logo{color:#f6d77a}.bar .top .cta{background:#f6d77a;color:#221a10}
 .bar::after{content:"";position:absolute;left:0;right:0;top:calc(100% - 14px);height:64px;background:url(/tinsel.webp) center top/auto 100% repeat-x;pointer-events:none;z-index:3}
 main>:first-child{padding-top:58px}
@@ -66,8 +66,7 @@ main>:first-child{padding-top:58px}
 .g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px 44px;align-items:center}
 .dark a.btn{border-color:var(--glow)}
 body{background:linear-gradient(180deg,#f3d27a,#efc65c 420px,#e9b94a)}
-.dark{position:relative;background:#0e4447 radial-gradient(circle at 12% 18%,#fff6 0 1px,#0000 2px) 0 0/90px 70px,#0e4447 repeating-linear-gradient(90deg,#0000 0 30px,#ffffff0f 30px 48px,#0000002b 48px 70px)}
-.dark{background:radial-gradient(circle,#fff4 0 1px,#0000 1.6px) 0 0/97px 61px,radial-gradient(circle,#f6d77a55 0 1px,#0000 1.6px) 40px 30px/71px 83px,repeating-linear-gradient(90deg,#0000 0 30px,#ffffff0f 30px 48px,#0000002b 48px 70px),#0e4447}
+.dark{position:relative;background:#06211f url(/curtain.jpg) center top/640px 640px}
 .dark h2{color:#f6d77a}.light{color:var(--ink)}
 .stagebg{position:relative;color:#fdf6e3;background:#06110f url(/stage.jpg) center/cover no-repeat;padding-top:16px}@media(max-width:760px){.stagebg{background-size:auto 100%;background-position:8% 50%}}
 .stagebg h1{color:#f6d77a;text-shadow:0 3px 0 #06222499}.stagebg .cont{background:#fdf6e3;color:#221a10}.stagebg .cont a{background:#a8201a;color:#fff;border-color:#a8201a}
