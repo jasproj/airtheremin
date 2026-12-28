@@ -68,7 +68,7 @@ body{background:linear-gradient(180deg,#f3d27a,#efc65c 420px,#e9b94a)}
 .dark{position:relative;background:#0e4447 radial-gradient(circle at 12% 18%,#fff6 0 1px,#0000 2px) 0 0/90px 70px,#0e4447 repeating-linear-gradient(90deg,#0000 0 30px,#ffffff0f 30px 48px,#0000002b 48px 70px)}
 .dark{background:radial-gradient(circle,#fff4 0 1px,#0000 1.6px) 0 0/97px 61px,radial-gradient(circle,#f6d77a55 0 1px,#0000 1.6px) 40px 30px/71px 83px,repeating-linear-gradient(90deg,#0000 0 30px,#ffffff0f 30px 48px,#0000002b 48px 70px),#0e4447}
 .dark h2{color:#f6d77a}.light{color:var(--ink)}
-.stagebg{position:relative;color:#fdf6e3;background:radial-gradient(ellipse at 50% 0,#f6d77a33,#0000 60%),radial-gradient(circle,#fff4 0 1px,#0000 1.6px) 0 0/97px 61px,repeating-linear-gradient(90deg,#0000 0 30px,#ffffff0f 30px 48px,#0000002b 48px 70px),#0e4447;padding-top:16px}
+.stagebg{position:relative;color:#fdf6e3;background:#06110f url(/stage.jpg) center/cover no-repeat;padding-top:16px}@media(max-width:760px){.stagebg{background-size:auto 100%;background-position:8% 50%}}
 .stagebg h1{color:#f6d77a;text-shadow:0 3px 0 #06222499}.stagebg .cont{background:#fdf6e3;color:#221a10}.stagebg .cont a{background:#a8201a;color:#fff;border-color:#a8201a}
 .hosts{margin:0}.hosts img{display:block;width:100%;height:auto;border-radius:18px;border:5px solid #f6d77a;box-shadow:0 0 0 2px #a97a1d,0 14px 30px #0008}
 .hosts figcaption{font:400 19px/1.2 "Bowlby One",Impact,sans-serif;color:#f6d77a;text-align:center;margin-top:12px}.hosts small{display:block;font:400 14px "Work Sans",sans-serif;color:#fdf6e3;margin-top:4px}
