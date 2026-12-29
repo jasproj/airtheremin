@@ -103,6 +103,7 @@ html{overflow-x:hidden;overflow-x:clip;max-width:100%}body{max-width:100%;overfl
 @media(max-width:760px){.pcs.hs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-18px;padding-inline:18px;scrollbar-width:none}.pcs.hs::-webkit-scrollbar{display:none}.pcs.hs a{flex:0 0 70%;scroll-snap-align:center}.pcs:not(.hs){grid-template-columns:1fr 1fr;gap:10px}.pcs:not(.hs) b{font-size:16px;padding:10px 11px 2px}.pcs:not(.hs) span{font-size:13.5px;padding:0 11px 11px}}
 footer a{color:inherit}
 .fs{display:grid;gap:14px;max-width:520px;margin:18px 0}.fs label{display:grid;gap:6px;font-weight:600}.fs input,.fs select,.fs textarea{font:inherit;padding:12px 14px;border-radius:12px;border:2px solid var(--ink);background:var(--body);color:var(--ink);min-height:48px;width:100%}
+.art{max-width:760px}.art .lead{font-size:1.15em;font-weight:600}.art h2{margin-top:30px}.art p{margin-top:12px}.art ul{margin:10px 0 0 20px}.art li{margin:6px 0}.art .src{font-size:15px}
 @keyframes rise{to{transform:translate(-18px,-115vh)}}
 @media(prefers-reduced-motion:reduce){.bub{display:none}}@media print{.bub,.bar::after{display:none}}
 @media print{.top,.tab,footer,.noprint{display:none!important}body{background:#fff;padding:0}.band{padding:0}.unit{box-shadow:none;border:2px solid #221a10}h1{font-size:30px}}
