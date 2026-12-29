@@ -762,7 +762,7 @@ function draw(){
  $('melbox').hidden=!cur.m;$('mel').textContent=cur.m||'';
  $('tip').hidden=!!cur.m||cur.g=='Your key';
  $('note').textContent=(easy&&r!=cur.r?'Easy key is for playing alone. It will clash with the recording. ':'')+(cur.n||'Play the recording, hum along, then find your first note at full correction.');
- $('trust').textContent=cur.g=='Lookup'?'Found by Claude. Check it against the recording.':cur.k?'Key agrees with a public chart dataset of song keys.':'Key from general knowledge. Check it against the recording.';
+ $('trust').textContent=cur.g=='Lookup'?'Found by Claude. Check it against the recording.':cur.k?'Key agrees with a published key listing.':'Key from general knowledge. Check it against the recording.';
  $('src').replaceChildren();(cur.u||[]).forEach(u=>{const a=document.createElement('a');a.href=u;a.textContent=new URL(u).hostname+' ';a.style.color='inherit';$('src').append(a)});
  $('said').textContent='';$('mapbox').hidden=!!cur.m&&PLAY.has(cur.t);PLAY.set(cur.m?cur.t:'');
 }
